@@ -6,8 +6,10 @@ Do the following to Complete this assignment:
 
 2. Enter your First Name: Stewart
 
-3. Enter your favourite animal: Bunnies
+3. Enter your favourite animal: Bears
 
 4. Now click the green 'commit changes' button at the bottom.
 
 5. Done!
+
+Hello World!!
